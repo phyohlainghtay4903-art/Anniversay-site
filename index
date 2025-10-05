@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>365 Days of Us 💕</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(to bottom right, #ffd6e8, #fff);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: #ffb3c6;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .timeline {
+      border-left: 3px solid #ff9a9e;
+      padding-left: 20px;
+    }
+
+    .event {
+      margin-bottom: 30px;
+    }
+
+    .event h3 {
+      color: #ff4f7b;
+    }
+
+    .gallery img {
+      width: 100%;
+      max-width: 250px;
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-style: italic;
+      background: #ffb3c6;
+      color: white;
+    }
+
+    a {
+      color: #ff4f7b;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>365 Days of Us 💖</h1>
+    <p>October 10, 2024 — Our First Anniversary</p>
+  </header>
+
+  <section>
+    <h2>🌸 Our Journey</h2>
+    <div class="timeline">
+      <div class="event">
+        <h3>Day 1 — How We Met</h3>
+        <p>It all started with a message... and somehow that small “hi” became my favorite sound in the world.</p>
+      </div>
+      <div class="event">
+        <h3>Day 100 — Our First Video Call</h3>
+        <p>I still remember how nervous I was seeing your smile for the first time. It felt like home.</p>
+      </div>
+      <div class="event">
+        <h3>Day 365 — Today</h3>
+        <p>One year later, and I love you even more than I thought was possible. Distance means nothing when hearts are this close.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>🎵 Our Playlist</h2>
+    <p>Listen to the songs that remind me of you: <a href="YOUR_SPOTIFY_PLAYLIST_LINK" target="_blank">Click here 💕</a></p>
+  </section>
+
+  <section>
+    <h2>💌 A Letter for You</h2>
+    <p>
+      My love, every moment with you—no matter how far apart—has been the most beautiful part of my life. 
+      I can’t wait for the day I finally hold your hand again. Until then, you’re always in my heart.
+    </p>
+  </section>
+
+  <footer>
+    <p>Happy 1st Anniversary, my love ❤️<br>— From your forever person</p>
+  </footer>
+
+</body>
+</html>
